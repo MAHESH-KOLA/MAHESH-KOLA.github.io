@@ -1,36 +1,36 @@
-# Mahesh Kola: Portfolio
+# Mahesh Kola · Software Engineer, AI Systems
 
-A fast, single-page portfolio in plain HTML, CSS and JavaScript. There is no build step and nothing to install.
+**Live site → [mahesh-kola.github.io](https://mahesh-kola.github.io/)**
 
-```
-index.html          all content (edit text here)
-css/style.css       design system, layout, animations, light/dark themes
-js/main.js          neural-network hero canvas, reveals, case-study modal, theme, etc.
-assets/
-  Mahesh_Kola_Resume.pdf      linked from the "Résumé" buttons
-  certificates/*.pdf          linked from each certificate's "View" link
-  img/                        photo, favicons, og-image.png (link-preview image)
-```
+[![Portfolio preview](assets/img/og-image.png)](https://mahesh-kola.github.io/)
 
-## Preview locally
-Double-click `index.html`, or serve the folder:
+My personal portfolio. I build production GenAI, RAG, computer-vision and distributed systems at Centific.
 
+## What's inside
+- **Experience:** roles at Centific, Shape-Fitness and IIIT Hyderabad.
+- **Selected work:** six case studies, including a RAG chatbot, video-understanding pipelines on Apache Ray, the AI Data Foundry platform (Python + Angular), and AI talent search for OneForma. Click any card for the problem, approach and result.
+- **Skills, recognition and coding profiles:** hackathon win, 2× Star Performer, LeetCode, GeeksforGeeks and CodeChef.
+- **Learning:** education and verified course certificates.
+- **Résumé:** one-click PDF download.
+
+## How it's built
+- Plain HTML, CSS and JavaScript, with no framework, no build step and no dependencies.
+- Interactive neural-network background drawn on `<canvas>`; it pauses when off-screen.
+- Light and dark themes, a responsive layout for phones, and scroll-in animations.
+- Accessible: respects *reduced motion*, supports keyboard navigation, and works without JavaScript.
+- SEO and link previews through Open Graph tags and schema.org data.
+- Hosted on GitHub Pages.
+
+## Run locally
 ```bash
+git clone https://github.com/MAHESH-KOLA/MAHESH-KOLA.github.io.git
+cd MAHESH-KOLA.github.io
 python -m http.server 8000   # then open http://localhost:8000
 ```
 
-## Deploy (free)
-- **GitHub Pages:** push this folder to a repo named `MAHESH-KOLA.github.io`. The site goes live at `https://mahesh-kola.github.io`.
-- **Netlify / Vercel:** drag and drop this folder (Netlify), or import the repo (Vercel). No build command is needed.
+## Contact
+- Email: [maheshkolaa@gmail.com](mailto:maheshkolaa@gmail.com)
+- LinkedIn: [mahesh-kola-588659248](https://www.linkedin.com/in/mahesh-kola-588659248/)
 
-The site URL `https://mahesh-kola.github.io/` is already set in `index.html` (`og:url`, `og:image`, `canonical`, and `url`/`image` in the JSON-LD). If you move to a custom domain, replace that address in those places. LinkedIn and WhatsApp previews need an absolute URL to show the card.
-
-## Common updates
-- **New résumé:** replace `assets/Mahesh_Kola_Resume.pdf` and keep the same file name.
-- **New certificate:** copy a `<article class="cert">` block in the *Learning* section, then update the "9 courses · 122+ hours" line.
-- **Problem counts (LeetCode, GFG):** search `800+`, `850+` and `1,600+` in `index.html`.
-- **Case studies:** each card in the *Work* section has a `<template class="case__detail">` that holds the pop-up content.
-
-## Handy links
-- `index.html?theme=light` opens the site in light mode.
-- `index.html#case-purview` opens a case study directly. The other IDs are `isaac`, `aidf`, `oneforma`, `radar` and `centaurus`.
+---
+© Mahesh Kola. You're welcome to learn from the code. Please don't reuse my personal content, photos or résumé.
